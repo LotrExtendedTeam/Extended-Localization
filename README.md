@@ -15,11 +15,16 @@ Please check the [Website for up-to-date-status](https://lotrextendedteam.github
 
 ## Contributing Instructions:
 ### Localizations:
-If you wish to contribute, fork the repo, then add your new/updated lang files to your fork, then create a PR to this repo to have your localizations added into Extended.
+#### Option 1: GitHub Pull Request
+If you wish to contribute via GitHub, fork the repo, add your new/updated lang files to your fork, then create a PR to this repo to have your localizations added into Extended.
 
-When updating localizations, ensure removed lines are removed, and all new lines are added. If the contents of a key changes, ensure your translation reflects the new value/meaning.
+#### Option 2: Discord Upload
+Alternatively, you can upload your new/updated lang files directly to the [localization Discord channel](https://discord.com/channels/1161385130804387881/1584643509082661096).
 
-Check the [Website](https://lotrextendedteam.github.io/Extended-Localization/) for info on what to correct.
+---
+
+When updating localizations, ensure removed lines are removed, and all new lines are added. If the contents of a key changes, ensure your translation reflects the new value/meaning.  
+Check the [Website](https://lotrextendedteam.github.io/Extended-Localization/) for up-to-date localization progress.
 
 ## Github Tutorials
 *  How to fork: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository
